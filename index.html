@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Al-jas Food Cart - The Taste Of Excitement</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo-container">
+                <div class="logo-circle">
+                    <div class="logo-text-arabic">حفل لم</div>
+                    <div class="logo-divider"></div>
+                    <div class="logo-text-english">The Taste Of Excitement</div>
+                    <div class="logo-cart-icon">🛒</div>
+                </div>
+            </div>
+            <div class="header-content">
+                <h1 class="brand-title">Al-jas Food Cart</h1>
+                <div class="header-title">MENU</div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Shop Information -->
+    <section class="shop-info">
+        <div class="container">
+            <div class="shop-card">
+                <h3>📍 Shop 1</h3>
+                <p>Ghandhi road near government school Panruti</p>
+                <a href="tel:9345769395">📞 9345769395</a>
+            </div>
+            <div class="shop-card">
+                <h3>📍 Shop 2</h3>
+                <p>Indira Gandhi road Peter England opposite Panruti</p>
+                <a href="tel:9345769395">📞 9345769395</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Sections -->
+    <main class="main-content">
+        <div class="container">
+            <!-- BUN BUTTER JAM Section -->
+            <section class="menu-section">
+                <div class="section-header">
+                    <h2 class="section-title">BUN BUTTER JAM</h2>
+                    <div class="section-icon">🍞</div>
+                </div>
+                <div class="menu-grid">
+                    <div class="menu-item" data-category="bun">
+                        <div class="item-badge veg">VEG</div>
+                        <div class="item-content">
+                            <h3>BUN BUTTER JAM</h3>
+                            <p class="item-price">40 RS</p>
+                            <button class="add-btn" onclick="addToCart('BUN BUTTER JAM', 40, 'veg')">
+                                <span>Add</span>
+                                <span class="btn-icon">+</span>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="menu-item" data-category="bun">
+                        <div class="item-badge veg">VEG</div>
+                        <div class="item-content">
+                            <h3>BUTTER SCOTCH BUN</h3>
+                            <p class="item-price">50 RS</p>
+                            <button class="add-btn" onclick="addToCart('BUTTER SCOTCH BUN', 50, 'veg')">
+                                <span>Add</span>
+                                <span class="btn-icon">+</span>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="menu-item" data-category="bun">
+                        <div class="item-badge veg">VEG</div>
+                        <div class="item-content">
+                            <h3>PEANNUT BUN BUTTER</h3>
+                            <p class="item-price">50 RS</p>
+                            <button class="add-btn" onclick="addToCart('PEANNUT BUN BUTTER', 50, 'veg')">
+                                <span>Add</span>
+                                <span class="btn-icon">+</span>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="menu-item" data-category="bun">
+                        <div class="item-badge veg">VEG</div>
+                        <div class="item-content">
+                            <h3>CHOCO BUN BUTER</h3>
+                            <p class="item-price">60 RS</p>
+                            <button class="add-btn" onclick="addToCart('CHOCO BUN BUTER', 60, 'veg')">
+                                <span>Add</span>
+                                <span class="btn-icon">+</span>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="menu-item" data-category="bun">
+                        <div class="item-badge veg">VEG</div>
+                        <div class="item-content">
+                            <h3>COTTON CANDY BUN</h3>
+                            <p class="item-price">60 RS</p>
+                            <button class="add-btn" onclick="addToCart('COTTON CANDY BUN', 60, 'veg')">
+                                <span>Add</span>
+                                <span class="btn-icon">+</span>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="menu-item" data-category="bun">
+                        <div class="item-badge veg">VEG</div>
+                        <div class="item-content">
+                            <h3>DOUBLE CHOCOLATE BUN</h3>
+                            <p class="item-price">70 RS</p>
+                            <button class="add-btn" onclick="addToCart('DOUBLE CHOCOLATE BUN', 70, 'veg')">
+                                <span>Add</span>
+                                <span class="btn-icon">+</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SPICY Section -->
+            <section class="menu-section">
+                <div class="section-header">
+                    <h2 class="section-title">SPICY</h2>
+                    <div class="section-icon">🌶️</div>
+                </div>
+                <div class="menu-grid">
+                    <div class="menu-item" data-category="spicy">
+                        <div class="item-badge veg">VEG</div>
+                        <div class="item-content">
+                            <h3>CHUTNEY MASKA BUN</h3>
+                            <p class="item-price">50 RS</p>
+                            <button class="add-btn" onclick="addToCart('CHUTNEY MASKA BUN', 50, 'veg')">
+                                <span>Add</span>
+                                <span class="btn-icon">+</span>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="menu-item" data-category="spicy">
+                        <div class="item-badge non-veg">NON-VEG</div>
+                        <div class="item-content">
+                            <h3>CHICKEN BUN BUTER</h3>
+                            <p class="item-price">80 RS</p>
+                            <button class="add-btn" onclick="addToCart('CHICKEN BUN BUTER', 80, 'non-veg')">
+                                <span>Add</span>
+                                <span class="btn-icon">+</span>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="menu-item" data-category="spicy">
+                        <div class="item-badge non-veg">NON-VEG</div>
+                        <div class="item-content">
+                            <h3>LAYS CHICKEN</h3>
+                            <p class="item-price">80 RS</p>
+                            <button class="add-btn" onclick="addToCart('LAYS CHICKEN', 80, 'non-veg')">
+                                <span>Add</span>
+                                <span class="btn-icon">+</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- MOJITO Section -->
+            <section class="menu-section">
+                <div class="section-header">
+                    <h2 class="section-title">MOJITO</h2>
+                    <div class="section-icon">🥤</div>
+                </div>
+                <div class="menu-grid">
+                    <div class="menu-item" data-category="mojito">
+                        <div class="item-badge veg">VEG</div>
+                        <div class="item-content">
+                            <h3>BLUE CURACAO MOJITO</h3>
+                            <p class="item-price">50 RS</p>
+                            <button class="add-btn" onclick="addToCart('BLUE CURACAO MOJITO', 50, 'veg')">
+                                <span>Add</span>
+                                <span class="btn-icon">+</span>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="menu-item" data-category="mojito">
+                        <div class="item-badge veg">VEG</div>
+                        <div class="item-content">
+                            <h3>STRAWBERRY MOJITO</h3>
+                            <p class="item-price">50 RS</p>
+                            <button class="add-btn" onclick="addToCart('STRAWBERRY MOJITO', 50, 'veg')">
+                                <span>Add</span>
+                                <span class="btn-icon">+</span>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="menu-item" data-category="mojito">
+                        <div class="item-badge veg">VEG</div>
+                        <div class="item-content">
+                            <h3>GREEN APPLE MOJITO</h3>
+                            <p class="item-price">50 RS</p>
+                            <button class="add-btn" onclick="addToCart('GREEN APPLE MOJITO', 50, 'veg')">
+                                <span>Add</span>
+                                <span class="btn-icon">+</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- BREAD OMELETTE Section -->
+            <section class="menu-section">
+                <div class="section-header">
+                    <h2 class="section-title">BREAD OMELETTE</h2>
+                    <div class="section-icon">🍳</div>
+                </div>
+                <div class="menu-grid">
+                    <div class="menu-item" data-category="omelette">
+                        <div class="item-badge non-veg">NON-VEG</div>
+                        <div class="item-content">
+                            <h3>BREAD OMELETTE</h3>
+                            <p class="item-price">60 RS</p>
+                            <button class="add-btn" onclick="addToCart('BREAD OMELETTE', 60, 'non-veg')">
+                                <span>Add</span>
+                                <span class="btn-icon">+</span>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="menu-item" data-category="omelette">
+                        <div class="item-badge non-veg">NON-VEG</div>
+                        <div class="item-content">
+                            <h3>CHEESE BREAD OMELETTE</h3>
+                            <p class="item-price">70 RS</p>
+                            <button class="add-btn" onclick="addToCart('CHEESE BREAD OMELETTE', 70, 'non-veg')">
+                                <span>Add</span>
+                                <span class="btn-icon">+</span>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="menu-item" data-category="omelette">
+                        <div class="item-badge non-veg">NON-VEG</div>
+                        <div class="item-content">
+                            <h3>LAYS BREAD OMELETTE</h3>
+                            <p class="item-price">70 RS</p>
+                            <button class="add-btn" onclick="addToCart('LAYS BREAD OMELETTE', 70, 'non-veg')">
+                                <span>Add</span>
+                                <span class="btn-icon">+</span>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="menu-item" data-category="omelette">
+                        <div class="item-badge non-veg">NON-VEG</div>
+                        <div class="item-content">
+                            <h3>CHICKEN BREAD OMELETTE</h3>
+                            <p class="item-price">80 RS</p>
+                            <button class="add-btn" onclick="addToCart('CHICKEN BREAD OMELETTE', 80, 'non-veg')">
+                                <span>Add</span>
+                                <span class="btn-icon">+</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- THATTU ELLADAI SET Section -->
+            <section class="menu-section">
+                <div class="section-header">
+                    <h2 class="section-title">THATTU ELLADAI SET</h2>
+                    <div class="section-icon">🍽️</div>
+                </div>
+                <div class="menu-grid">
+                    <div class="menu-item" data-category="elladai">
+                        <div class="item-badge veg">VEG</div>
+                        <div class="item-content">
+                            <h3>THATTU ELLADAI SET</h3>
+                            <p class="item-price">20 RS</p>
+                            <button class="add-btn" onclick="addToCart('THATTU ELLADAI SET', 20, 'veg')">
+                                <span>Add</span>
+                                <span class="btn-icon">+</span>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="menu-item" data-category="elladai">
+                        <div class="item-badge non-veg">NON-VEG</div>
+                        <div class="item-content">
+                            <h3>MAYONNAISE ELLADAI SET</h3>
+                            <p class="item-price">30 RS</p>
+                            <button class="add-btn" onclick="addToCart('MAYONNAISE ELLADAI SET', 30, 'non-veg')">
+                                <span>Add</span>
+                                <span class="btn-icon">+</span>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="menu-item" data-category="elladai">
+                        <div class="item-badge non-veg">NON-VEG</div>
+                        <div class="item-content">
+                            <h3>CHICKEN ELLADAI SET</h3>
+                            <p class="item-price">40 RS</p>
+                            <button class="add-btn" onclick="addToCart('CHICKEN ELLADAI SET', 40, 'non-veg')">
+                                <span>Add</span>
+                                <span class="btn-icon">+</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SANDWICH Section -->
+            <section class="menu-section">
+                <div class="section-header">
+                    <h2 class="section-title">SANDWICH</h2>
+                    <div class="section-icon">🥪</div>
+                </div>
+                <div class="menu-grid">
+                    <div class="menu-item" data-category="sandwich">
+                        <div class="item-badge veg">VEG</div>
+                        <div class="item-content">
+                            <h3>VEG SANDWICH</h3>
+                            <p class="item-price">30 - 60 RS</p>
+                            <div class="size-selector">
+                                <button class="size-btn" onclick="addToCart('VEG SANDWICH (HALF)', 30, 'veg')">Half 30RS</button>
+                                <button class="size-btn" onclick="addToCart('VEG SANDWICH (FULL)', 60, 'veg')">Full 60RS</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="menu-item" data-category="sandwich">
+                        <div class="item-badge veg">VEG</div>
+                        <div class="item-content">
+                            <h3>CHEESE SANDWICH</h3>
+                            <p class="item-price">40 - 80 RS</p>
+                            <div class="size-selector">
+                                <button class="size-btn" onclick="addToCart('CHEESE SANDWICH (HALF)', 40, 'veg')">Half 40RS</button>
+                                <button class="size-btn" onclick="addToCart('CHEESE SANDWICH (FULL)', 80, 'veg')">Full 80RS</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="menu-item" data-category="sandwich">
+                        <div class="item-badge non-veg">NON-VEG</div>
+                        <div class="item-content">
+                            <h3>CHICKEN SANDWICH</h3>
+                            <p class="item-price">50 - 100 RS</p>
+                            <div class="size-selector">
+                                <button class="size-btn" onclick="addToCart('CHICKEN SANDWICH (HALF)', 50, 'non-veg')">Half 50RS</button>
+                                <button class="size-btn" onclick="addToCart('CHICKEN SANDWICH (FULL)', 100, 'non-veg')">Full 100RS</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <aside class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h2>Your Cart</h2>
+            <button class="close-cart" onclick="toggleCart()">×</button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <div class="empty-cart">
+                <div class="empty-icon">🛒</div>
+                <p>Your cart is empty</p>
+            </div>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span id="cartTotal">0 RS</span>
+            </div>
+            <div class="cart-actions">
+                <button class="btn-clear" onclick="clearCart()">Clear Cart</button>
+                <button class="btn-pay" onclick="showPayment()">Pay Now</button>
+            </div>
+        </div>
+    </aside>
+
+    <!-- Cart Button -->
+    <button class="cart-fab" onclick="toggleCart()">
+        <span class="cart-icon">🛒</span>
+        <span class="cart-count" id="cartCount">0</span>
+    </button>
+
+    <!-- Payment Modal -->
+    <div class="modal-overlay" id="paymentModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Payment</h2>
+                <button class="close-modal" onclick="closePayment()">×</button>
+            </div>
+            <div class="modal-body">
+                <div class="shop-selection-section">
+                    <h3>Select Shop Location</h3>
+                    <div class="shop-options">
+                        <label class="shop-option">
+                            <input type="radio" name="shopLocation" value="shop1" checked>
+                            <div class="shop-option-content">
+                                <strong>📍 Shop 1</strong>
+                                <span>Ghandhi road near government school Panruti</span>
+                            </div>
+                        </label>
+                        <label class="shop-option">
+                            <input type="radio" name="shopLocation" value="shop2">
+                            <div class="shop-option-content">
+                                <strong>📍 Shop 2</strong>
+                                <span>Indira Gandhi road Peter England opposite Panruti</span>
+                            </div>
+                        </label>
+                    </div>
+                </div>
+                <div class="qr-section">
+                    <h3>Scan QR Code to Pay</h3>
+                    <div class="qr-placeholder">
+                        <div id="qrcode"></div>
+                        <p>Scan with your payment app</p>
+                    </div>
+                </div>
+                <div class="order-summary" id="orderSummary"></div>
+                <div class="payment-actions">
+                    <button class="btn-print" onclick="printBill()">Print Bill</button>
+                    <button class="btn-whatsapp" onclick="placeOrder()">Place Order via WhatsApp</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>Website Developed By <strong>Indira Kumar Panneerselvam (LaraMcLaren)</strong></p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
